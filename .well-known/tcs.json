@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "dashy",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "dashboard",
+    "startpage",
+    "bookmarks"
+  ],
+  "suggestedName": "dashy",
+  "name": {
+    "ja": "Dashy",
+    "en": "Dashy"
+  },
+  "description": {
+    "ja": "よく使うサービスやブックマーク、ウィジェット、検索バーをまとめて整理できるカスタマイズ性の高いオープンソースのスタートページ・ダッシュボードです。",
+    "en": "A customizable open-source startpage and dashboard for organizing your apps, bookmarks, widgets, themes, and instant web search."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "public/web-icons/dashy-pwa_512x512.png"
+}
